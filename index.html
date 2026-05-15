@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🎈 Floating Balloons -->
+<div class="balloons">
+    <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<!-- 🎂 Hero Section -->
+<section class="hero">
+    <h1>Happy Birthday <span id="name">Friend</span> 🎂</h1>
+    <p class="subtitle">A special day for a special person 💖</p>
+</section>
+
+<!-- 🎠 Image Slider -->
+<section class="slider">
+    <div class="slides">
+        <img src="essy_(1).jpeg" class="active">
+        <img src="essy_(2).jpeg">
+        <img src="essy_(3).jpeg">
+    </div>
+</section>
+
+<!-- 📖 Story Section -->
+<section class="story">
+    <h2>Our Story 💕</h2>
+    <div class="timeline">
+        <div class="event">🌟 The day we met was unforgettable</div>
+        <div class="event">😂 All the laughter we've shared</div>
+        <div class="event">💪 Tough times we overcame</div>
+        <div class="event">🎉 Today we celebrate YOU</div>
+    </div>
+</section>
+
+<!-- 🌸 Flowers -->
+<div class="flowers">
+    🌸 🌺 🌼 🌷 🌹 🌻
+</div>
+
+<!-- 🎁 Button -->
+<button onclick="showMessage()">Click for Surprise 🎁</button>
+
+<!-- 💌 Hidden Message -->
+<div id="message" class="hidden">
+    You are amazing and deserve all the happiness in the world 💖🎉
+</div>
+
+<!-- 🎵 Background Music -->
+<audio id="bgMusic" loop>
+    <source src="chike.mp3" type="audio/mpeg">
+    <button onclick="document.getElementById('bgMusic').play()">
+    TEST MUSIC
+</button>
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
